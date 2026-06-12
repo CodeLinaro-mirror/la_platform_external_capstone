@@ -5,9 +5,10 @@ third_party {
     type: HOMEPAGE
     value: "https://github.com/aquynh/capstone"
   }
-  url {
-    type: GIT
+  identifier {
+    type: "Git"
     value: "https://github.com/aquynh/capstone"
+    version: "fee83fcc1ad096c22d4f2066ccb58ad1a76a9886"
   }
   version: "fee83fcc1ad096c22d4f2066ccb58ad1a76a9886"
   license_type: RECIPROCAL
